@@ -1,2 +1,2 @@
 # Application configuration
-timeout = 30
+timeout = 45
