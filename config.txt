@@ -1,2 +1,3 @@
 # Application configuration
-timeout = 90
+# Timeout agreed with ops team
+timeout = 60
